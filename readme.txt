@@ -1,5 +1,5 @@
 Welcome to MyProject!
 
-Author: Mathew
+Author: Mathew Afonso
 
 Twiter: MatthewMachava

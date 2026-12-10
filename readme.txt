@@ -1,4 +1,4 @@
-Welcome to MyProject!
+Welcome to the "GIT for beginners"  MyProject!
 
 
 Author: Mathew Afonso Machava
